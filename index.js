@@ -7,6 +7,8 @@ const connectToMongoDB = require('./database/connectToMongoDB')
 app.use(express.json())
 app.use(logger('dev'))
 
+const usersRouter = require("./routes/usersRouter");
+app.use("/api/v1/users", usersRouter);
 
 const PORT = 3000;
 
